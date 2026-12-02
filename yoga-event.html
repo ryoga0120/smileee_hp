@@ -8,8 +8,9 @@
   <meta property="og:title" content="椅子ヨガ×足のチェック｜足元から、身体を整える。">
   <meta property="og:description" content="2026年12月27日（日）春日部市民文化会館 小会議室2。座ったままできるやさしいヨガと、足形計測で足の状態を知る約120分。">
   <meta property="og:type" content="website">
-  <link rel="stylesheet" href="styles.css?v=20261202-yoga">
-  <script src="site.js?v=20261202-yoga" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261202c">
+  <link rel="stylesheet" href="yoga-event.css?v=20261202c">
+  <script src="site.js?v=20261202c" defer></script>
 </head>
 <body>
 
@@ -45,31 +46,29 @@
 
   <main class="ylp">
 
-    <!-- 上段：キャッチ／写真／講師（チラシ上半分と同じ配置） -->
-    <section class="ylp-top">
-      <div class="container ylp-top-grid">
-
-        <div class="ylp-copy">
-          <p class="ylp-kicker">いつものわたしに、<br>やさしい時間を</p>
-          <h1><span>足元から、</span><br><span>身体を整える。</span></h1>
+    <!-- 1. キャッチ＋写真 -->
+    <section class="ylp-sec ylp-hero">
+      <div class="ylp-wrap ylp-hero-grid">
+        <div class="ylp-hero-copy">
+          <p class="ylp-kicker">いつものわたしに、やさしい時間を</p>
+          <h1 class="ylp-title"><span>足元から、</span><span>身体を整える。</span></h1>
           <p class="ylp-sub">椅子ヨガ×足のチェック</p>
-          <p class="ylp-lead">座ったままでできるやさしいヨガと、<br>足の状態を知ることで、<br>心とからだを整える特別な時間です。</p>
+          <p class="ylp-lead">座ったままでできるやさしいヨガと、足の状態を知ることで、心とからだを整える特別な時間です。</p>
+          <div class="ylp-hero-meta">
+            <p><span class="ylp-tag">開催日</span>2026.12.27（日）</p>
+            <p><span class="ylp-tag">会場</span>春日部市民文化会館 小会議室2</p>
+          </div>
+          <a class="ylp-btn ylp-btn-pink" href="#reserve">予約する</a>
         </div>
-
-        <div class="ylp-photo">
+        <div class="ylp-hero-photo">
           <img src="assets/yoga/yoga-hero.jpg" width="250" height="560" decoding="async" alt="椅子に座って両腕を伸ばす女性">
         </div>
+      </div>
+    </section>
 
-        <article class="ylp-person ylp-person-ayami">
-          <img src="assets/yoga/yoga-ayami.jpg" width="368" height="368" decoding="async" alt="大村 彩美">
-          <div>
-            <p class="ylp-tag">講師</p>
-            <h2>大村 彩美</h2>
-            <p class="ylp-person-role">ヨガインストラクター</p>
-            <p>股関節脱臼と外反母趾の悩みからヨガを始める。外反母趾用オーダーメイドシューズ事業を行う(株)smileee代表</p>
-          </div>
-        </article>
-
+    <!-- 2. 3つの体験 -->
+    <section class="ylp-sec">
+      <div class="ylp-wrap">
         <ul class="ylp-points">
           <li>
             <img src="assets/yoga/yoga-chair.jpg" width="136" height="134" loading="lazy" decoding="async" alt="椅子に座ってヨガをする様子">
@@ -82,31 +81,44 @@
           <li>
             <img class="ylp-feet" src="assets/yoga/yoga-feet.png" width="232" height="220" loading="lazy" decoding="async" alt="">
             <p>あなたの足の状態を<br>チェック</p>
-            <small>当日に足形を計測。<br>後日、LINEで分析レポートをお届けします。</small>
+            <small>当日に足形を計測。後日、LINEで分析レポートをお届けします。</small>
           </li>
         </ul>
-
-        <article class="ylp-person ylp-person-shimizu">
-          <div>
-            <p class="ylp-tag">指導・監修</p>
-            <h2>清水 新悟</h2>
-            <p class="ylp-person-role">埼玉県立大学 助教<br>博士（学術）・理学療法士</p>
-            <p>足部の機能評価と動作分析の専門家<br>(一社)ダイナミックアライメント研究所 代表理事</p>
-          </div>
-          <img src="assets/avatars/dr.shimizu.png" width="197" height="328" loading="lazy" decoding="async" alt="清水 新悟">
-        </article>
-
       </div>
     </section>
 
-    <!-- イベントの流れ -->
-    <section class="ylp-band">
-      <div class="container">
+    <!-- 3. 講師・監修 -->
+    <section class="ylp-sec">
+      <div class="ylp-wrap ylp-people">
+        <article class="ylp-person">
+          <img class="ylp-person-photo ylp-round" src="assets/yoga/yoga-ayami.jpg" width="368" height="368" loading="lazy" decoding="async" alt="大村 彩美">
+          <div>
+            <span class="ylp-tag">講師</span>
+            <h2>大村 彩美</h2>
+            <p class="ylp-role">ヨガインストラクター</p>
+            <p>股関節脱臼と外反母趾の悩みからヨガを始める。外反母趾用オーダーメイドシューズ事業を行う(株)smileee代表。</p>
+          </div>
+        </article>
+        <article class="ylp-person">
+          <img class="ylp-person-photo" src="assets/avatars/dr.shimizu.png" width="197" height="328" loading="lazy" decoding="async" alt="清水 新悟">
+          <div>
+            <span class="ylp-tag">指導・監修</span>
+            <h2>清水 新悟</h2>
+            <p class="ylp-role">埼玉県立大学 助教／博士（学術）・理学療法士</p>
+            <p>足部の機能評価と動作分析の専門家。(一社)ダイナミックアライメント研究所 代表理事。</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. イベントの流れ -->
+    <section class="ylp-sec">
+      <div class="ylp-wrap">
         <div class="ylp-flow">
-          <p class="ylp-tag ylp-tag-lg">イベントの流れ（約120分）</p>
+          <h2 class="ylp-tag ylp-tag-lg">イベントの流れ（約120分）</h2>
           <ol>
-            <li><img src="assets/yoga/yoga-step1.png" width="92" height="92" loading="lazy" decoding="async" alt=""><div><b>01</b><strong>受付・<br>足の状態チェック</strong></div></li>
-            <li><img src="assets/yoga/yoga-step2.png" width="92" height="92" loading="lazy" decoding="async" alt=""><div><b>02</b><strong>足形計測</strong><small>（フットプリント・写真撮影）</small></div></li>
+            <li><img src="assets/yoga/yoga-step1.png" width="92" height="92" loading="lazy" decoding="async" alt=""><div><b>01</b><strong>受付・足の状態チェック</strong></div></li>
+            <li><img src="assets/yoga/yoga-step2.png" width="92" height="92" loading="lazy" decoding="async" alt=""><div><b>02</b><strong>足形計測</strong><small>フットプリント・写真撮影</small></div></li>
             <li><img src="assets/yoga/yoga-step3.png" width="92" height="92" loading="lazy" decoding="async" alt=""><div><b>03</b><strong>椅子ヨガを体験</strong></div></li>
             <li><img src="assets/yoga/yoga-step4.png" width="92" height="92" loading="lazy" decoding="async" alt=""><div><b>04</b><strong>身体の変化を確認</strong><small>結果をもとにアドバイス</small></div></li>
           </ol>
@@ -114,62 +126,65 @@
       </div>
     </section>
 
-    <!-- 開催情報・予約 -->
-    <section class="ylp-info" id="reserve">
-      <div class="container ylp-info-grid">
-
-        <div class="ylp-info-main">
-          <div class="ylp-row ylp-row-date">
-            <div>
-              <p class="ylp-tag">開催日</p>
-              <p class="ylp-date">2026.<span>12.27</span><em>(日)</em></p>
-            </div>
-            <div>
-              <p class="ylp-tag">開催時間</p><span class="ylp-cap">（各回 定員16名）</span>
-              <div class="ylp-times">
-                <p><span>午前の部</span>10:30〜12:30</p>
-                <p><span>午後の部</span>14:00〜16:00</p>
-              </div>
+    <!-- 5. 開催概要 -->
+    <section class="ylp-sec">
+      <div class="ylp-wrap">
+        <div class="ylp-info">
+          <div class="ylp-info-item ylp-info-date">
+            <span class="ylp-tag">開催日</span>
+            <p class="ylp-date">2026.<span>12.27</span><em>(日)</em></p>
+          </div>
+          <div class="ylp-info-item">
+            <span class="ylp-tag">開催時間</span><span class="ylp-cap">各回 定員16名</span>
+            <div class="ylp-times">
+              <p><span>午前の部</span>10:30〜12:30</p>
+              <p><span>午後の部</span>14:00〜16:00</p>
             </div>
           </div>
-
-          <div class="ylp-row ylp-row-place">
+          <div class="ylp-info-item">
+            <span class="ylp-tag">会場</span>
+            <p class="ylp-big">春日部市民文化会館<br>小会議室2</p>
+          </div>
+          <div class="ylp-info-item ylp-info-pair">
             <div>
-              <p class="ylp-tag">会場</p>
-              <p class="ylp-big">春日部市民文化会館<br>小会議室2</p>
-            </div>
-            <div>
-              <p class="ylp-tag">参加費（予定）</p>
+              <span class="ylp-tag">参加費（予定）</span>
               <p class="ylp-num">2,000<small>円</small></p>
             </div>
             <div>
-              <p class="ylp-tag">所要時間</p>
+              <span class="ylp-tag">所要時間</span>
               <p class="ylp-num"><small>約</small>120<small>分</small></p>
             </div>
           </div>
+        </div>
 
-          <div class="ylp-row ylp-row-for">
-            <div class="ylp-for">
-              <p class="ylp-tag">こんな方におすすめ</p>
-              <ul>
-                <li>ご自身の足の状態を知りたい方</li>
-                <li>足元から健康になりたい方</li>
-              </ul>
-            </div>
-            <p class="ylp-memo">動きやすい服装でお越しください。<br>ヨガ初心者の方も歓迎です。</p>
+        <div class="ylp-for">
+          <div class="ylp-for-box">
+            <span class="ylp-tag">こんな方におすすめ</span>
+            <ul>
+              <li>ご自身の足の状態を知りたい方</li>
+              <li>足元から健康になりたい方</li>
+            </ul>
+          </div>
+          <p class="ylp-memo">動きやすい服装でお越しください。<br>ヨガ初心者の方も歓迎です。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 予約 -->
+    <section class="ylp-sec" id="reserve">
+      <div class="ylp-wrap">
+        <div class="ylp-reserve">
+          <p class="ylp-reserve-title">＼ ご予約はこちら ／</p>
+          <img class="ylp-qr" src="assets/yoga/yoga-line-qr.png" width="290" height="290" loading="lazy" decoding="async" alt="LINE公式アカウントのQRコード">
+          <div class="ylp-reserve-btns">
+            <a class="ylp-btn ylp-btn-line" href="https://lin.ee/XA3D74Lh" target="_blank" rel="noopener noreferrer">LINEで予約する</a>
+            <a class="ylp-btn ylp-btn-pink" href="https://docs.google.com/forms/d/e/1FAIpQLSeBDuzC0zqf2JbryRDDpQnTHzpERNq3ifU4EMvOgslf7RmU9g/viewform" target="_blank" rel="noopener noreferrer">フォームで予約する</a>
           </div>
         </div>
 
-        <div class="ylp-reserve">
-          <p class="ylp-reserve-title">ご予約はこちら</p>
-          <img class="ylp-qr" src="assets/yoga/yoga-line-qr.png" width="290" height="290" loading="lazy" decoding="async" alt="LINE公式アカウントのQRコード">
-          <a class="btn ylp-btn-line" href="https://lin.ee/XA3D74Lh" target="_blank" rel="noopener noreferrer">LINEで予約する</a>
-          <a class="btn ylp-btn-form" href="https://docs.google.com/forms/d/e/1FAIpQLSeBDuzC0zqf2JbryRDDpQnTHzpERNq3ifU4EMvOgslf7RmU9g/viewform" target="_blank" rel="noopener noreferrer">フォームで予約する</a>
-        </div>
-
         <div class="ylp-bar">
-          <p>振込先：GMOあおぞらネット銀行<br>支店名：法人営業部（101）　普通　口座番号：1999190<br>口座名義：一般社団法人ダイナミックアライメント研究所</p>
-          <p>お問い合わせ先：<br>(株)smileee　<a href="mailto:info@smileee25254.com">info@smileee25254.com</a></p>
+          <p><b>振込先</b>GMOあおぞらネット銀行　法人営業部（101）<br>普通　1999190<br>口座名義：一般社団法人ダイナミックアライメント研究所</p>
+          <p><b>お問い合わせ先</b>(株)smileee<br><a href="mailto:info@smileee25254.com">info@smileee25254.com</a></p>
         </div>
 
         <p class="ylp-privacy">お預かりした個人情報は、<a href="privacy.html">プライバシーポリシー</a>に基づいて取り扱います。</p>
