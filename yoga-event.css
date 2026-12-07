@@ -75,6 +75,9 @@
 .ylp-times p{font-size:22px;font-weight:800;line-height:1.4}
 .ylp-times p+p{border-left:2px solid var(--yp-soft)}
 .ylp-times span{display:block;font-size:15px;font-weight:700}
+.ylp-times .ylp-closed{color:#a39599}
+.ylp-closed s{text-decoration-thickness:2px}
+.ylp-closed-badge{display:block;width:max-content;margin:4px auto 0;padding:2px 12px;border-radius:999px;background:#7a6a6f;color:#fff;font-size:13px;font-weight:800;letter-spacing:.08em}
 .ylp-big{margin-top:8px!important;font-size:24px;font-weight:900;line-height:1.4}
 .ylp-info-pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .ylp-num{margin-top:8px!important;font-size:42px;font-weight:900;line-height:1.1;white-space:nowrap}
